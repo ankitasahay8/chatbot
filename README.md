@@ -22,12 +22,12 @@ This is a full-stack chatbot application built using modern web technologies.
 ### Backend
 cd backend  
 npm install  
-npm start  
+node index.js  
 
 ### Frontend
 cd frontend  
 npm install  
-npm start  
+npm run dev  
 
 ## 📌 Future Improvements
 - Add AI-based responses
